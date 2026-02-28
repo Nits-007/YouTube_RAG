@@ -24,14 +24,14 @@ Built-in Memory: Maintains a chat history for a seamless conversational experien
   
   3. Setup Environment
     Create a virtual environment and install the required dependencies:
-      # Create venv
-      python -m venv venv
-      # Activate venv (Windows)
-      venv\Scripts\activate
-      # Activate venv (Mac/Linux)
-      source venv/bin/activate
-      # Install dependencies
-      pip install -r requirements.txt
+      Create venv
+        python -m venv venv
+      Activate venv (Windows)
+        venv\Scripts\activate
+      Activate venv (Mac/Linux)
+        source venv/bin/activate
+      Install dependencies
+        pip install -r requirements.txt
   
   4. Configuration
     Create a .env file in the root directory and add your Groq API key:
@@ -40,7 +40,7 @@ Built-in Memory: Maintains a chat history for a seamless conversational experien
 
 🛠️ Usage
 
-To run the app locally, execute:
+To run the app locally, execute
   uvicorn main:app --reload
   streamlit run app.py
 
@@ -52,8 +52,12 @@ Once the "Ready to chat!" message appears, start asking questions in the chat bo
 📦 Tech Stack
 
 Frontend: Streamlit
+
 LLM: Groq (Llama-3.1-8b-instant)
+
 Orchestration: LangChain
+
 Vector Database: FAISS
+
 Embeddings: HuggingFace (all-MiniLM-L6-v2)
          
