@@ -54,9 +54,11 @@ def process_video(req: VideoRequest):
 
         transcript_text = ""
         for d in transcript_list:
+            #[{'text': 'Hello everyone', 'start': 0.0},{'text': 'welcome to the video', 'start': 2.1}]
             if isinstance(d, dict):
                 transcript_text += d['text'] + " "
             else:
+                # Transcript( text="Hello everyone", start=0.0)
                 transcript_text += d.text + " " # Access as attribute if it's an object
 
         # Split text into chunks
